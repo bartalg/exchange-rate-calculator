@@ -1,0 +1,2 @@
+Your API Key: 68d9b277fac49606b9e61e68
+Example Request: https://v6.exchangerate-api.com/v6/68d9b277fac49606b9e61e68/latest/USD
